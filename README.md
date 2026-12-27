@@ -24,7 +24,6 @@ MangaHub is a design-first catalogue for discovering manga: a curated home page,
 - [TanStack React Query](https://tanstack.com/query) for data fetching and caching
 - [Axios](https://axios-http.com/) for HTTP requests
 - [Lucide](https://lucide.dev/) icons
-- [next-themes](https://github.com/pacocoursey/next-themes) for theme handling
 
 Deployed to GitHub Pages via GitHub Actions.
 
